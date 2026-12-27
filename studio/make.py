@@ -5,8 +5,7 @@ Leave out "voice" and "starts" for text and music only."""
 import json,subprocess,sys,os,glob
 from playwright.sync_api import sync_playwright
 H=os.path.dirname(os.path.abspath(__file__));R=lambda f:open(os.path.join(H,f),encoding='utf-8').read()
-mode,path,out=sys.argv[1:4];out=os.path.abspath(out);os.makedirs(out,exist_ok=True);os.chdir(out)
-src=os.path.join(H,path) if not os.path.exists(path) and not os.path.isabs(path) else path
+mode,path,out=sys.argv[1:4];out=os.path.abspath(out);src=os.path.abspath(path);os.makedirs(out,exist_ok=True);os.chdir(out)
 J=json.load(open(src,encoding='utf-8'));voice=J.get('voice')
 if voice and not os.path.isabs(voice):voice=os.path.join(os.path.dirname(os.path.abspath(src)),voice)
 D=[3.5,6.5,6.5,6.5,4.5];S=J.get('starts')
