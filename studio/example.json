@@ -1,0 +1,107 @@
+{
+ "voice": "voice.mp3",
+ "starts": [
+  0,
+  3.709,
+  10.475,
+  16.118,
+  22.387,
+  27.063,
+  31.896,
+  37.695,
+  43.886,
+  48.091,
+  53.002,
+  56.242,
+  62.198,
+  68.232,
+  73.953,
+  77.27
+ ],
+ "videos": [
+  {
+   "name": "fake-link-short",
+   "bg": "#3B1222",
+   "muted": "#E7BFCB",
+   "line": "#5E2538",
+   "key": 0,
+   "hook": "قبل ما تضغط <b>أي رابط</b>",
+   "hook_sub": "شوف هاي الـ3 علامات",
+   "scenes": [
+    {
+     "title": "اقرأ الاسم الحقيقي",
+     "sub": "آخر جزء قبل الخط المائل / مو أول الرابط",
+     "card": "<div class=lab>الرابط اللي وصلك</div><div class=url dir=ltr><span class=m data-hl=\".35\" style=\"--c:#F6C9C9\">mystore.com</span>.<span class=m data-hl=\".55\" style=\"--c:#FFD666\">login-check.example</span>/pay</div><div class=row data-a=\".35\"><i style=\"background:#F6C9C9\"></i>طُعم حتى تثق بيه</div><div class=row data-a=\".55\"><i style=\"background:#FFD666\"></i>هذا هو الموقع الحقيقي</div>"
+    },
+    {
+     "title": "انتبه للحروف المبدلة",
+     "sub": "رقم صفر بدل حرف o",
+     "card": "<div class=lab>شوف الفرق</div><div class=cmp data-a=\".05\" dir=ltr><span>good-shop.example</span><em class=ok>الأصلي</em></div><div class=cmp data-a=\".4\" dir=ltr><span>g<u>00</u>d-shop.example</span><em class=no>مزيف</em></div>"
+    },
+    {
+     "title": "إذا يستعجلك، شك بيه",
+     "sub": "الاستعجال خدعة حتى ما تفكر",
+     "card": "<div class=lab>رسالة من رقم غريب</div><div class=\"b ai\" data-a=\".1\">حسابك ينحذف اليوم!<br>اضغط الرابط حالاً</div><div class=stamp data-a=\".6\">علامة خطر</div>"
+    }
+   ],
+   "end": "لا تضغط. <b>افتح الموقع بنفسك</b>",
+   "cta": "دزّ المقطع لأهلك"
+  },
+  {
+   "name": "ai-study-short",
+   "bg": "#0E3A33",
+   "muted": "#B9DCD2",
+   "line": "#1F5A50",
+   "key": 3,
+   "hook": "ادرس <b>أذكى</b> بالذكاء الاصطناعي",
+   "hook_sub": "3 طرق تساعدك صح",
+   "scenes": [
+    {
+     "title": "خليه يبسّط لك",
+     "sub": "كأنك مبتدئ، وبمثال من حياتك",
+     "card": "<div class=\"b me\" data-a=\".05\">اشرح لي الجاذبية كأني مبتدئ، وبمثال من حياتي</div><div class=\"b ai\" data-a=\".5\">ترمي مفتاحك لفوق ويرجع لك؟ هذا لأن الأرض تسحبه</div>"
+    },
+    {
+     "title": "خليه يختبرك",
+     "sub": "الاختبار يثبّت المعلومة أكثر من القراءة",
+     "card": "<div class=\"b me\" data-a=\".2\">اسألني 5 أسئلة، وصحح أجوبتي</div><div class=\"b ai\" data-a=\".6\">السؤال 1: ليش القمر ما يوقع على الأرض؟</div>"
+    },
+    {
+     "title": "اسأله شنو الناقص",
+     "sub": "انطيه ملخصك أولاً",
+     "card": "<div class=\"b me\" data-a=\".05\">هذا ملخصي، شنو الناقص؟</div><div class=\"b ai\" data-a=\".5\">ناقصك تعريف الوزن، ومثال محلول</div>"
+    }
+   ],
+   "end": "ممكن يغلط، <b>راجع كتابك</b>",
+   "cta": "احفظ المقطع قبل الامتحان"
+  },
+  {
+   "name": "stolen-phone-short",
+   "bg": "#2A1B4D",
+   "muted": "#CDC1EA",
+   "line": "#45327A",
+   "key": -2,
+   "hook": "انسرق <b>موبايلك؟</b>",
+   "hook_sub": "سوي هاي الخطوات فوراً",
+   "scenes": [
+    {
+     "title": "اقفله عن بعد",
+     "sub": "من أي جهاز ثاني",
+     "card": "<div class=lab>العثور على جهازك</div><div class=cmp><span>موبايلي</span><em class=no data-off=\".72\">مفتوح</em></div><div class=btn2 data-a=\".3\">قفل الجهاز</div><div class=row data-a=\".72\" style=\"color:#1C8A4B\">تم، انقفل الموبايل</div>"
+    },
+    {
+     "title": "أوقف الشريحة",
+     "sub": "حتى ما توصلهم أكواد حساباتك",
+     "card": "<div class=lab>اتصال بشركة الخط</div><div class=\"b me\" data-a=\".1\">انسرق موبايلي، أريد إيقاف الشريحة</div><div class=\"b ai\" data-a=\".55\">تم إيقاف الشريحة</div>"
+    },
+    {
+     "title": "غيّر كلمة مرور بريدك",
+     "sub": "منه تنفتح باقي حساباتك",
+     "card": "<div class=lab>بريدك مربوط بيه</div><div class=cmp data-a=\".15\"><span>مواقع التواصل</span></div><div class=cmp data-a=\".35\"><span>الصور والملفات</span></div><div class=cmp data-a=\".55\"><span>حسابات الدفع</span></div>"
+    }
+   ],
+   "end": "لا تواجه السارق، <b>بلّغ الشرطة</b>",
+   "cta": "احفظ المقطع، يمكن تحتاجه"
+  }
+ ]
+}
