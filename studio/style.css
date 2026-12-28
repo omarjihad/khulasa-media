@@ -9,3 +9,4 @@
 .stamp{align-self:center;color:#D03434;border:8px solid #D03434;border-radius:22px;font-size:64px;font-weight:900;padding:4px 44px}.btn2{background:#D03434;color:#fff;text-align:center;border-radius:24px;font-size:50px;font-weight:900;padding:24px}
 .bar{position:absolute;top:130px;right:80px;width:920px;height:12px;border-radius:9px;background:var(--line)}.bar i{position:absolute;right:0;height:100%;border-radius:9px;background:#FFC93C}
 .hook .h{top:480px;font-size:144px}.hook .sub{top:1090px;font-size:70px;color:#fff}.end svg{position:absolute;width:320px;left:380px;top:400px}.end .h{top:800px;left:80px;text-align:center}.end .sub{top:1110px;left:80px;text-align:center;font-size:58px}
+.follow{position:absolute;top:1330px;left:50%;margin-left:-400px;width:800px;text-align:center;background:#FFC93C;color:#1C1C28;border-radius:34px;padding:26px 20px;font-size:54px;font-weight:900}

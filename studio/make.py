@@ -20,7 +20,7 @@ with sync_playwright() as p:
   for n,v in enumerate(J['videos']):
     name=v['name'];o=S[n*5];t=[round(x-o,3) for x in S[n*5:n*5+6]];ve=t[5];t[5]=round(ve+1.2,2)
     sc=''.join(f"<div class=s><div class=h><em>{i+1}.</em> {x['title']}</div><div class=sub>{x['sub']}</div><div class=card>{x['card']}</div></div>" for i,x in enumerate(v['scenes']))
-    html=f"<meta charset=utf-8><style>{R('common.css')}:root{{--bg:{v['bg']};--mut:{v['muted']};--line:{v['line']}}}body{{width:1080px;height:1920px;position:relative;background:var(--bg)}}{R('style.css')}</style><div class=bar><i></i></div><div class='s hook'><div class=h>{v['hook']}</div><div class=sub>{v['hook_sub']}</div></div>{sc}<div class='s end'>{R('logo.svg')}<div class=h>{v['end']}</div><div class=sub>{v['cta']}<br><b>Khulasa Tech</b></div></div><script>const T={t},V={ve};{R('anim.js')}</script>"
+    html=f"<meta charset=utf-8><style>{R('common.css')}:root{{--bg:{v['bg']};--mut:{v['muted']};--line:{v['line']}}}body{{width:1080px;height:1920px;position:relative;background:var(--bg)}}{R('style.css')}</style><div class=bar><i></i></div><div class='s hook'><div class=h>{v['hook']}</div><div class=sub>{v['hook_sub']}</div></div>{sc}<div class='s end'>{R('logo.svg')}<div class=h>{v['end']}</div><div class=sub>{v['cta']}<br><b>Khulasa Tech</b></div><div class=follow data-a='.15'>{v.get('follow','اشترك، كل يوم معلومة تفيدك')}</div></div><script>const T={t},V={ve};{R('anim.js')}</script>"
     f=os.path.join(out,name+'.html');open(f,'w',encoding='utf-8').write(html)
     g=br.new_page(viewport=dict(width=1080,height=1920));g.goto('file://'+f);g.evaluate("Promise.all([500,700,900].map(w=>document.fonts.load(w+' 40px C','اa')))")
     if mode=='still':
