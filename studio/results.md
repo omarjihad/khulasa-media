@@ -24,3 +24,5 @@ Channel: 1 subscriber, 5 public videos. Watch data, traffic and countries: not i
 - 2026-12-29: subscribers stay at 1. Not known why; the videos so far never ask for it. Experiment A tests that.
 - Experiment A starts with the videos of 2026-12-30 13:30 (card and voice both ask to subscribe). Judge no earlier than 2027-01-02. Until then keep length, opening style and title style the same.
 - Batch of 2026-12-30: two AI videos (finding wrong answers 13:30, exam plan 21:30) plus a new family, home internet (00:40).
+- Uploaded 2026-12-29, all private until their slot: nGTgdKaQVgs (30 Dec 13:30), oYG6AKx-pYE (30 Dec 21:30), -_Lv9qoOD_Q (31 Dec 00:40).
+- Practical: vidIQ can keep a post at "submitted" for 6-15 minutes; wait, never upload again. If Windsor shows an old cached list, ask with video_view_count and last_3dT.
