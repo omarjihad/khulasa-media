@@ -26,3 +26,5 @@ Channel: 1 subscriber, 5 public videos. Watch data, traffic and countries: not i
 - Batch of 2026-12-30: two AI videos (finding wrong answers 13:30, exam plan 21:30) plus a new family, home internet (00:40).
 - Uploaded 2026-12-29, all private until their slot: nGTgdKaQVgs (30 Dec 13:30), oYG6AKx-pYE (30 Dec 21:30), -_Lv9qoOD_Q (31 Dec 00:40).
 - Practical: vidIQ can keep a post at "submitted" for 6-15 minutes; wait, never upload again. If Windsor shows an old cached list, ask with video_view_count and last_3dT.
+- 2026-12-29, 20:16: the channel owner says the content is not in demand: no views, likes or followers coming. Numbers agree: study video 601 (+25 since 14:55), links 215, Telegram account 59, stolen phone 44, Windows 16 after 10 h. Topics so far were picked for usefulness, never checked for demand.
+- Until the owner picks a new direction: no more generic protection or maintenance tips; prefer AI for study with a real example on screen.
