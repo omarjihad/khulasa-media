@@ -1,7 +1,7 @@
 """Build Khulasa Tech Shorts.
 usage: python3 make.py still|film batch.json outdir
 batch.json: see example.json. "starts" = start second of each voice line (5 lines per video: hook, 3 steps, end) plus the total length.
-Leave out "voice" and "starts" for text and music only."""
+Leave out "voice" and "starts" for text and music only. "tail" = seconds kept after the last word (default 1.2)."""
 import json,subprocess,sys,os,glob
 from playwright.sync_api import sync_playwright
 H=os.path.dirname(os.path.abspath(__file__));R=lambda f:open(os.path.join(H,f),encoding='utf-8').read()
@@ -18,7 +18,7 @@ exe=next((x for x in ['/usr/bin/google-chrome','/usr/bin/chromium']+glob.glob('/
 with sync_playwright() as p:
   br=p.chromium.launch(**({'executable_path':exe} if exe else {}))
   for n,v in enumerate(J['videos']):
-    name=v['name'];o=S[n*5];t=[round(x-o,3) for x in S[n*5:n*5+6]];ve=t[5];t[5]=round(ve+1.2,2)
+    name=v['name'];o=S[n*5];t=[round(x-o,3) for x in S[n*5:n*5+6]];ve=t[5];t[5]=round(ve+J.get('tail',1.2),2)
     sc=''.join(f"<div class=s><div class=h><em>{i+1}.</em> {x['title']}</div><div class=sub>{x['sub']}</div><div class=card>{x['card']}</div></div>" for i,x in enumerate(v['scenes']))
     html=f"<meta charset=utf-8><style>{R('common.css')}:root{{--bg:{v['bg']};--mut:{v['muted']};--line:{v['line']}}}body{{width:1080px;height:1920px;position:relative;background:var(--bg)}}{R('style.css')}</style><div class=bar><i></i></div><div class='s hook'><div class=h>{v['hook']}</div><div class=sub>{v['hook_sub']}</div></div>{sc}<div class='s end'>{R('logo.svg')}<div class=h>{v['end']}</div><div class=sub>{v['cta']}<br><b>Khulasa Tech</b></div><div class=follow data-a='.15'>{v.get('follow','اشترك، كل يوم معلومة تفيدك')}</div></div><script>const T={t},V={ve};{R('anim.js')}</script>"
     f=os.path.join(out,name+'.html');open(f,'w',encoding='utf-8').write(html)
