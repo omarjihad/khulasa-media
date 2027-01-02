@@ -52,3 +52,5 @@ Channel: 1 subscriber, 5 public videos. Watch data, traffic and countries: not i
 - Experiment B starts with the videos of 2027-01-03 13:30: shorter close (one advice, one short subscribe line, "tail" 0.4 in the data). Close is 5-6 s instead of 7-8 s, whole video about 27 s instead of 29-30 s. Compare watched % and subscribers per 1000 views with nGTgdKaQVgs, oYG6AKx-pYE, -_Lv9qoOD_Q. Judge no earlier than 2027-01-06. Keep opening, title style and the subscribe card the same until then.
 - Batch of 2027-01-02: two AI for study videos (long lecture 13:30, English practice 21:30) plus a new family, search tricks (00:40). Each card shows a worked example.
 - Next idea to test after B: show the subscribe card earlier, before the closing line.
+- Uploaded 2027-01-02, all private until their slot: SFf8KS_59Qw (3 Jan 13:30), FHUbNENaL6k (3 Jan 21:30), slrmIe8HK9w (4 Jan 00:40).
+- vidIQ credits after this batch: 81, 14 per voiceover. That covers the runs of 3-7 January; the next refill is 12 January 12:40 Baghdad (150 per cycle, about 10 voiceovers). Batches without a voice must be compared separately in experiment B.
